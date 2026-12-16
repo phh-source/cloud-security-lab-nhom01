@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khu vực nội bộ – Lab 2 Zero Trust</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="badge">Đã xác thực thành công (Authenticated &amp; Authorized)</p>
+      <h1>Khu vực nội bộ – Lab Tuần 2 (IAM &amp; Zero Trust)</h1>
+      <p class="subtitle">Bạn đã vượt qua lớp kiểm soát truy cập (Cloudflare Pages Middleware + GitHub OAuth + JWT)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Trạng thái truy cập thành công</h2>
+      <p>Chúc mừng! Yêu cầu của bạn đã vượt qua đầy đủ 2 bước kiểm soát của mô hình IAM &amp; Zero Trust:</p>
+      <ul>
+        <li><strong>Authentication (Xác thực):</strong> Đã đăng nhập thành công qua GitHub OAuth và được cấp JWT Cookie (<code>cf_lab_session</code> có cờ <code>HttpOnly</code>, <code>Secure</code>).</li>
+        <li><strong>Authorization (Phân quyền):</strong> Tài khoản GitHub của bạn nằm trong danh sách cho phép (<code>ALLOWED_USERS</code>) trên Cloudflare Environment Variables.</li>
+      </ul>
+      <p>
+        <a class="btn-danger" href="/api/logout">Đăng xuất (Xóa phiên JWT)</a>
+        <a class="btn-secondary" href="/">Quay lại trang chủ</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Tóm tắt kiến thức Lab Tuần 2</h2>
+      <div class="grid">
+        <article class="info-box">
+          <h3>Authentication vs Authorization</h3>
+          <ul>
+            <li><strong>Authentication:</strong> Xác minh bạn là ai (đăng nhập GitHub OAuth).</li>
+            <li><strong>Authorization:</strong> Kiểm tra bạn có quyền làm gì (chính sách <code>ALLOWED_USERS</code>).</li>
+          </ul>
+        </article>
+        <article class="info-box">
+          <h3>Nguyên lý Zero Trust</h3>
+          <ul>
+            <li>Không mặc định tin cậy bất kỳ truy cập nào (kể cả từ mạng nội bộ).</li>
+            <li>Mọi request tới tài nguyên bảo vệ đều đi qua Policy Enforcement Point (<code>_middleware.js</code>).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 – Khu vực nội bộ được bảo vệ | Môn An toàn Điện toán Đám mây</p>
+    </div>
+  </footer>
+</body>
+</html>
