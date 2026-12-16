@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website thực hành học phần An toàn Điện toán Đám mây - Triển khai trên Cloudflare Pages">
+  <title>An toàn Điện toán Đám mây - Nhóm [Điền số nhóm]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="badge">Học phần: An toàn Điện toán Đám mây</p>
+      <h1>Cloud Security Lab Portfolio – Nhóm [01]</h1>
+      <p class="subtitle">Trang web tĩnh triển khai trên hạ tầng Cloudflare Pages (PaaS + Edge CDN)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- PHẦN 1: THÔNG TIN THÀNH VIÊN NHÓM -->
+    <section class="card" id="members">
+      <h2>1. Thông tin thành viên nhóm</h2>
+      <p class="note">Sinh viên thay đổi thông tin dưới đây thành thông tin thật của nhóm trước khi đẩy lên GitHub.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Họ và tên</th>
+              <th>MSSV</th>
+              <th>Vai trò</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Nguyễn Văn A</td>
+              <td>22000001</td>
+              <td>Nhóm trưởng – Triển khai Cloud</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Trần Thị B</td>
+              <td>22000002</td>
+              <td>Kiểm thử bảo mật &amp; Báo cáo</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Lê Văn C</td>
+              <td>22000003</td>
+              <td>Phân tích kiến trúc &amp; Tài liệu</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PHẦN 2: NỘI DUNG TỔNG HỢP LAB 1 -->
+    <section class="card" id="lab1">
+      <h2>2. Tóm tắt kiến thức Lab Tuần 1</h2>
+      <div class="grid">
+        <article class="info-box">
+          <h3>Mô hình dịch vụ Cloud</h3>
+          <ul>
+            <li><strong>IaaS:</strong> Thuê hạ tầng (máy ảo, mạng, lưu trữ). Ví dụ: AWS EC2, Azure VM.</li>
+            <li><strong>PaaS:</strong> Thuê nền tảng triển khai ứng dụng. Ví dụ: Cloudflare Pages, Heroku.</li>
+            <li><strong>SaaS:</strong> Dùng phần mềm hoàn chỉnh qua trình duyệt. Ví dụ: Gmail, Office 365.</li>
+          </ul>
+        </article>
+
+        <article class="info-box">
+          <h3>Vai trò của CDN &amp; HTTPS</h3>
+          <ul>
+            <li><strong>CDN (Edge Network):</strong> Phân phối nội dung từ máy chủ gần người dùng nhất, giảm độ trễ và chống DDoS.</li>
+            <li><strong>HTTPS (TLS):</strong> Mã hóa dữ liệu trên đường truyền, xác thực danh tính máy chủ qua chứng chỉ số.</li>
+            <li><strong>Security Headers:</strong> Giảm thiểu tấn công XSS, Clickjacking và MIME Sniffing trên trình duyệt.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PHẦN 3: LỘ TRÌNH 5 TUẦN THỰC HÀNH (DÙNG ĐỂ MỞ RỘNG Ở LAB 2 - LAB 5) -->
+    <section class="card" id="roadmap">
+      <h2>3. Lộ trình 5 bài Lab thực hành</h2>
+      <ol class="roadmap-list">
+        <li><strong>Lab 1 (Đang thực hiện):</strong> Kiến trúc Cloud, Deploy Cloudflare Pages &amp; Phân tích An toàn cơ bản.</li>
+        <li><strong>Lab 2 (Sắp tới):</strong> Quản lý truy cập (IAM) &amp; Bảo vệ website bằng Cloudflare Zero Trust Access.</li>
+        <li><strong>Lab 3 (Sắp tới):</strong> Phát hiện &amp; Khắc phục lỗ hổng bảo mật web theo OWASP Top 10.</li>
+        <li><strong>Lab 4 (Sắp tới):</strong> Giám sát (Monitoring), Nhật ký (Logging) &amp; Phát hiện hành vi bất thường.</li>
+        <li><strong>Lab 5 (Sắp tới):</strong> Ứng phó sự cố (Incident Response) &amp; Tổng kết học phần.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 – Nhóm [01] | Môn An toàn Điện toán Đám mây</p>
+    </div>
+  </footer>
+</body>
+</html>
